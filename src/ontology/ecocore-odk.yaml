@@ -2,6 +2,8 @@ id: ecocore
 title: "Ontology of Core Ecological Concepts"
 github_org: EcologicalSemantics
 repo: ecocore
+git_main_branch: master
+workflows: []
 report_fail_on: ERROR
 use_dosdps: TRUE
 export_formats:

@@ -27,6 +27,7 @@ vars:
 
 subClassOf:
   text: "'decomposition'"
+  vars: []
 
 equivalentTo:
   text: "'decomposition' and ('has_input' some %s)"

@@ -27,6 +27,7 @@ vars:
 
 subClassOf:
   text: "'autotrophy'"
+  vars: []
 
 equivalentTo:
   text: "'autotrophy' and ('occurs_in' some %s)"
