@@ -224,7 +224,7 @@ $(EDIT_PREPROCESSED): $(SRC)
 OBO_REPORT              = $(SRC)-obo-report
 REPORTS                 = $(OBO_REPORT)
 REPORT_FILES            = $(foreach report, $(REPORTS), $(REPORTDIR)/$(report).tsv)
-REPORT_FAIL_ON          = None
+REPORT_FAIL_ON          = ERROR
 REPORT_LABEL            = --labels true
 REPORT_PROFILE_OPTS     = 
 
