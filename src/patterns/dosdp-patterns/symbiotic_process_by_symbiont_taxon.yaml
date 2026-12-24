@@ -26,6 +26,7 @@ vars:
 
 subClassOf:
   text: "'symbiosis'"
+  vars: []
 
 equivalentTo:
   text: "'symbiosis' and ('has_participant' some %s)"

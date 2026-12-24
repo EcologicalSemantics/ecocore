@@ -14,7 +14,7 @@ jobs:
   ontology_qc:
     name: Ontology QC
     runs-on: ubuntu-latest
-    container: obolibrary/odkfull:v1.6.1
+    container: obolibrary/odkfull:v1.7
 
     steps:
       - uses: actions/checkout@v4
@@ -27,7 +27,7 @@ jobs:
   reports:
     name: Generate reports
     runs-on: ubuntu-latest
-    container: obolibrary/odkfull:v1.6.1
+    container: obolibrary/odkfull:v1.7
     # Only run reports on pushes to master, not on every PR
     if: github.event_name == 'push' && github.ref == 'refs/heads/master'
 
